@@ -1,0 +1,6 @@
+{
+  "name": "Royal 8-Ball Club",
+  "description": "Competitive 8-ball pool billiard game with real-time friend matches, live chat, cue skins, hit visual effects, weekly tournaments, global leaderboard, and server-side anti-cheat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
